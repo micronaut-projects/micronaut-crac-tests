@@ -35,7 +35,7 @@ jobs:
           df -h
 
       - name: "📥 Checkout repository"
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -46,7 +46,7 @@ jobs:
           java-version: ${{ matrix.java }}
 
       - name: "🗄️ Checkout the utils"
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
         with:
           repository: CRaC/utils
           path: utils
